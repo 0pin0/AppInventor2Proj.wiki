@@ -4,7 +4,7 @@ Welcome to the Proj1 wiki!
 
 ***
 
-[Proj1Sub1](https://github.com/0pin0/AppInventor2Proj/wiki/Proj1Sub1)
+[Proj1Sub1](https://github.com/0pin0/AppInventor2Proj/wiki/語音計步器_Sub1)
 
 
 ***
